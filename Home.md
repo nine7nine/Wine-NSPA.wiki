@@ -13,7 +13,7 @@ Setting up your Environment / Features in Wine-NSPA.
 
 * https://github.com/nine7nine/Wine-NSPA/wiki/Wine-NSPA:-Environment-Variables-&&-Feature-Setup
 
-### Software-&-Desktop-Integration:
+### Software and Desktop Integration:
 
 Recommended Software and Desktop Integration Tips:
 
