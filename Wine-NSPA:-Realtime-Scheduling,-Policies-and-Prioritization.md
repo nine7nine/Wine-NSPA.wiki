@@ -1,6 +1,6 @@
 ### Thread Scheduling, Policies and Priorities
 
-One of the focuses of Wine-NSPA is to make Wine highly-preemptive. This fork has additional scheduling and RT 
+One of the focuses of Wine-NSPA is to make Wine highly-Preemptive. This fork has additional scheduling and RT 
 capabilities; leveraging out-or-tree scheduling patches and other modifications to do so. It contains some stark 
 differences from Wine-Staging's wine-rt patch and other attempts at making wine more RT capable.
 
