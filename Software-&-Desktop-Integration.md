@@ -58,4 +58,6 @@ Check out some .desktop examples that I have in this repo, found here:
 
 * https://github.com/nine7nine/Wine-NSPA/tree/main/examples/system
 
- 
+Specifically, have a look in the VST2/3-As-Standalone Folders. These are in use on my system and provide a nice seamless
+experience, using VSTs as Standalone apps. You may also notice that for VSTs that I didn't have icons for; I simply 
+created them myself. 
