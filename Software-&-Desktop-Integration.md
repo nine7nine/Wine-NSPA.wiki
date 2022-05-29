@@ -1,7 +1,7 @@
 
 ### Preface
 
-Having Wine, Proaudio apps and VSTs nicely integrated into your Desktop is important and can be a real PITA, if you
+Getting Wine, Proaudio apps and VSTs nicely integrated into your Desktop is important and can be a real PITA, if you
 don't put thought into how to accomplish this. People use customized scripts, app developers are coming up with all sorts 
 of tricks and tailoring solutions to solve all kinds of issues, related to ease-of-use and Desktop integration.
 
