@@ -26,8 +26,8 @@ be running Winelib applications, because threading is handled differently, in so
 
 * Yabridge: https://github.com/robbert-vdh/yabridge
 
-The best winelib VST bridge/host, imo. Actively developed and maintained integrates well with DAWs and other applications. 
-I highly recommend Yabridge and use it to host all VSTs. 
+The best winelib VST bridge/host, IMHO. Actively developed, maintained and Yabridge integrates well with DAWs and other 
+applications. I highly recommend Yabridge; I use it to host my VSTs. 
 
 * Carla: https://github.com/falkTX/Carla
 
