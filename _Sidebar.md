@@ -1,5 +1,5 @@
 
-### Table of Contents:
+# Table of Contents:
 __________________________
 
 [Wine-NSPA: Wiki Home](https://github.com/nine7nine/Wine-NSPA/wiki)
