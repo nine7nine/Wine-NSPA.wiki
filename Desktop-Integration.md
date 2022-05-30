@@ -2,9 +2,9 @@
 
 ![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/VST-As-Standalone-dock.png)
 
-Personally, I think it's critically important and very nice to have integration with my (Gnome) Desktop / Linux Desktop. 
-My primary way of doing so is to setup my Wine-NSPA Environment Variables system-wide / globally. Have a look here for 
-more info;
+The first step towrads having Desktop Integration, meaning being able to launch applications with Wine-NSPA's feature
+sets enabled is to setup Wine-NSPA's Environment Variables globally. IF you haven't already; read the page below for 
+information on how to set up Environment Variables globally.
 
 * https://github.com/nine7nine/Wine-NSPA/wiki/Wine-NSPA:-Environment-Variables-&&-Feature-Setup
 
