@@ -21,7 +21,7 @@ that's great), but at the moment; I personally recommend using Jack2.
 ASIO driver for Wine. Personally, I don't use standalone applications in Wine-NSPA. However, sometimes, I may still need to 
 launch one and having the WineASIO driver installed and available is a good thing. Why don't I use Standalone apps? recent 
 versions of Wine are a bit finicky with them. There can be some issues with locking and also due to gcc's stack smashing 
-detector, I've bumped into issues running multiple standalone proaudio applications. -- On top of this, you really want to 
+detector; I've bumped into issues running multiple standalone proaudio applications. -- On top of this, you really want to 
 be running Winelib applications, because threading is handled differently, in some cases.
 
 * Yabridge: https://github.com/robbert-vdh/yabridge
