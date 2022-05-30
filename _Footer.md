@@ -1,1 +1,1 @@
-[HOME](https://github.com/nine7nine/Wine-NSPA/wiki#wine-nspa-wiki-home)
+[HOME](https://github.com/nine7nine/Wine-NSPA/wiki#wine-nspa-wiki-home) [RT](https://github.com/nine7nine/Wine-NSPA/wiki/Wine-NSPA:-Realtime-Scheduling,-Policies-and-Prioritization) [DESKTOP](https://github.com/nine7nine/Wine-NSPA/wiki/Desktop-Integration) [SOFTWARE](https://github.com/nine7nine/Wine-NSPA/wiki/Software-Recommendations)
