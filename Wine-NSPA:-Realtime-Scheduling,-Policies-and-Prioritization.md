@@ -15,8 +15,8 @@ Have a look below;
 
 Here, we can see wine's own process threads are running as Real-Time. What you can't see here is that these threads
 are mostly futex-related and are running with SCHED_RR policy, while the highest RT priority threads are FIFO. -- Some 
-threads are hardcoded to be SCHED_FIFO. These include Wineserver, kernel-mode APCs and all THREAD_PRIORITY_TIME_CRITICAL 
-threads. However, the main process threads do not run as Real-Time... 
+threads are hardcoded to be SCHED_FIFO, as they do not want SCHED_RR behaviour. -- These include Wineserver, kernel-mode APCs 
+and all THREAD_PRIORITY_TIME_CRITICAL threads. However, the main process threads do not run as Real-Time... 
 
 Next, let's have a look at application threads; 
 
