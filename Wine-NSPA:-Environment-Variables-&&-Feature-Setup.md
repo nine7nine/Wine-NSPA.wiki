@@ -1,6 +1,6 @@
 ### Setting up your environment for Wine-NSPA:
 
-![](https://github.com/nine7nine/Wine-NSPA/raw/main/examples/images/terminal-banner.png)
+![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/pthread-banner.png)
 
 Most of Wine-NSPA's features are enabled or setup via Environment Variables, so in order to make use of them; you
 are required to have them set up, before running Wine-NSPA / your apps. Generally, the best way to do this is to
