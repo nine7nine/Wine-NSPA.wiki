@@ -2,7 +2,7 @@ __________________________
 ### Table of Contents:
 __________________________
 
-* [Wine-NSPA: Wiki Home](https://github.com/nine7nine/Wine-NSPA/wiki#wine-nspa-wiki-home)
+* [Wine-NSPA: Wiki Home](https://github.com/nine7nine/Wine-NSPA/wiki)
 
 * [Realtime-Scheduling, Policies and Prioritization](https://github.com/nine7nine/Wine-NSPA/wiki/Wine-NSPA:-Realtime-Scheduling,-Policies-and-Prioritization)
 
