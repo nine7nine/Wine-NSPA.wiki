@@ -40,8 +40,10 @@ note: I suggest building from the git branch, as well.
 
 * Kushview Element: https://kushview.net/ && https://github.com/kushview/Element
 
-This is a personal favorite of mine. I run the Windows version in Wine; VST-as-Standalone style. This gives me a nice 
-Sand-boxed VST host, where I can have flexible routing and connectivity. I can save/recall sessions and all of that jazz.
+This is a personal favorite of mine. I run the Windows version of Element in Wine; VST-as-Standalone style. ~ This gives 
+me a nice Sand-boxed VST host, where I can have flexible routing and connectivity, and I can also save/recall sessions 
+and all of that jazz... Sometimes, it's advantageous to host VSTs in a Windows-based host. In particular, sometimes 
+performance can be better and sometimes it can be helpful in keeping your VSTs isolated from your DAW.
 
 ### Desktop Integration
 
