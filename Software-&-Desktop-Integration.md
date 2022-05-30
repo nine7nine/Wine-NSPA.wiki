@@ -3,7 +3,7 @@
 
 Getting Wine, Proaudio apps and VSTs nicely integrated into your Desktop is important and can be a real PITA, if you
 don't put thought into how to accomplish this. People use customized scripts, app developers are coming up with all sorts 
-of tricks and tailoring solutions to solve all kinds of issues, related to ease-of-use and Desktop integration.
+of tricks and tailoring solutions to solve all kinds of issues; related to ease-of-use and Desktop integration.
 
 I cannot possibly cover all workflows and use-cases, but I can give a few tips from my own usage. I keep things fairly simple,
 as I don't like a lot of complexity or hassles... First, lets cover some useful software;
