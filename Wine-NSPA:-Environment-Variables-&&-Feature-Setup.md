@@ -8,8 +8,9 @@ simply setup Wine-NSPA's Environment globally / system-wide.
 
 Why? because in order to have ease-of-use and desktop integration, you don't want to manually have to set them up
 every time you launch an app. ~ This is especially true when using .desktop files / launchers. The process is very 
-simple. On my system, I set all of my desired Environment Variables in /etc/environment. Here is what that looks 
-like; 
+simple. On my system, I set all of my desired Environment Variables in /etc/environment. 
+
+Here is what that looks like; 
 
 ```
 #
