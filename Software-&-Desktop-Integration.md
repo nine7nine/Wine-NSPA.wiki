@@ -13,8 +13,8 @@ as I don't like a lot of complexity or hassles... First, lets cover some useful 
 * Jack Audio Connection Kit: https://jackaudio.org/
 
 I've been using Jack2 for years and years. Yes, Pipewire also may be an option for some. But I do not use or 
-test Wine-NSPA Pipewire, due to lack luster performance and bugs that I hit. It may be the future of linuxaudio (and that's 
-great), but at the moment; I personally recommend using Jack2. 
+test Wine-NSPA with Pipewire, due to lack luster performance and bugs that I hit. It may be the future of linuxaudio (and 
+that's great), but at the moment; I personally recommend using Jack2. 
 
 * WineASIO: https://github.com/wineasio/wineasio
 
