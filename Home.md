@@ -16,7 +16,7 @@ Setting up your Environment / Features in Wine-NSPA.
 
 ### Desktop Integration:
 
-Some desktop integration tips.
+Some desktop integration tips; VST-As-Standalone (Using Carla-Single & Yabgridge).
 
 * https://github.com/nine7nine/Wine-NSPA/wiki/Desktop-Integration
 
