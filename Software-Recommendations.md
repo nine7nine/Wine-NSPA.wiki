@@ -1,6 +1,6 @@
 ## Software
 
-![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/software-banner.png)
+![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/ace_knobs-banner.png)
 
 ### Jack Audio Connection Kit: 
 
