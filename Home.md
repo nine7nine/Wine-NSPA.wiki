@@ -16,10 +16,12 @@ Setting up your Environment / Features in Wine-NSPA.
 
 ### Desktop Integration:
 
+Some desktop integration tips.
+
 * https://github.com/nine7nine/Wine-NSPA/wiki/Desktop-Integration
 
-Recommended Software and Desktop Integration Tips:
-
 ### Software Recommendations:
+
+A few wine-related software recommendations.
 
 * https://github.com/nine7nine/Wine-NSPA/wiki/Software-Recommendations
