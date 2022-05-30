@@ -1,4 +1,4 @@
-### Desktop Integration
+## Desktop Integration
 
 ![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/VST-As-Standalone-dock.png)
 
