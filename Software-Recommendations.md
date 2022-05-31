@@ -41,7 +41,7 @@ quite well for this purpose and provides excellent Desktop Integration.
 
 note: I suggest building from the git branch, as well. 
 
-### Kushview Element
+### Kushview Element:
 
 https://kushview.net/ && https://github.com/kushview/Element
 
@@ -50,7 +50,7 @@ This gives me a nice Sand-boxed VST host, where I can have flexible routing and 
 sessions and all of that jazz. Sometimes, it's advantageous to host VSTs in a Windows-based host. In particular, 
 performance can be better and it can be helpful in keeping your VSTs isolated from your DAW.
 
-### VSTs?
+### VSTs?:
 
 I'm not going to give a list of recommendations for VST plugins; there are simply too many out there to list.
 
