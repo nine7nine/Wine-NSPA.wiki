@@ -20,8 +20,8 @@ Specifically, have a look in the VST2/3-As-Standalone Folders. These are in use 
 experience, using VSTs as Standalone apps. You may also notice that for VSTs that I didn't have icons for; I simply 
 created them myself. This method requires Yabridge + Carla-Single binary.
 
-_Note: Sometimes VST3's can have issues that the VST2 version of a plugin may not have. For example, I prefer to use 
+Note: Sometimes VST3's can have issues that the VST2 version of a plugin may not have. For example, I prefer to use 
 Kushview Element as VST2-as-Standalone; the VST3 plugin has some stability + resize issues. Personally, I think VST2s tend 
 to be a little more 'proven' and have less quirks.
 
-In any case, Element VST2 plugin can host VST3, so it's a non-issue for my setup._
+In any case, Element VST2 plugin can host VST3, so it's a non-issue for my setup.
