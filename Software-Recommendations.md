@@ -1,4 +1,4 @@
-## Software
+## Software Suggestions
 
 ![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/ace_knobs-banner.png)
 
@@ -17,11 +17,11 @@ https://github.com/wineasio/wineasio
 Personally, I tend to avoid standalone applications (.exe) in Wine-NSPA. However, sometimes, I may still need to 
 launch one and having the WineASIO driver installed and available is still a good thing. 
 
-Why don't I use or recommend using Standalone Windows apps? 
+_Why don't I use or recommend using Standalone Windows apps? 
 
 Recent versions of Wine are a bit finicky with them. There can be some issues with locking/blocking and also due to gcc's 
 stack smashing detector; I've bumped into issues running multiple standalone proaudio applications, with WineASIO. -- On 
-top of this, you really want to be running Winelib applications, because threading is handled differently (--> read properly!).
+top of this, you really want to be running Winelib applications, because threading is handled differently (--> read properly!)._
 
 ### Yabridge: 
 
@@ -41,13 +41,21 @@ quite well for this purpose and provides excellent Desktop Integration.
 
 note: I suggest building from the git branch, as well. 
 
-### 
+### Kushview Element
 
-Kushview Element: https://kushview.net/ && https://github.com/kushview/Element
+https://kushview.net/ && https://github.com/kushview/Element
 
 Kushview Element is a personal favorite of mine. I run the Windows version of Element in Wine; VST-as-Standalone style. 
 This gives me a nice Sand-boxed VST host, where I can have flexible routing and connectivity, and I can also save/recall 
 sessions and all of that jazz. Sometimes, it's advantageous to host VSTs in a Windows-based host. In particular, 
 performance can be better and it can be helpful in keeping your VSTs isolated from your DAW.
 
-_I'm not going to give a list of recommendations for VST plugins; there are simply too many out there to list._
+### VSTs?
+
+_I'm not going to give a list of recommendations for VST plugins; there are simply too many out there to list.
+
+But if you are curious; I mostly use Native Instruments Komplete 13, (AAS) Applied Acoustics Systems and U-he plugins. 
+These are my goto plugins and cover almost of my needs._
+
+Finally, just to reiterate an important detial; I recommend avoiding standalone Windows applications. You are much 
+better off using Winelib-based apps, full stop.
