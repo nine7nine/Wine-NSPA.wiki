@@ -52,7 +52,7 @@ performance can be better and it can be helpful in keeping your VSTs isolated fr
 
 ### VSTs?
 
-_I'm not going to give a list of recommendations for VST plugins; there are simply too many out there to list.
+I'm not going to give a list of recommendations for VST plugins; there are simply too many out there to list.
 
 But if you are curious; I mostly use Native Instruments Komplete 13, (AAS) Applied Acoustics Systems and U-he plugins. 
-These are my goto plugins and cover almost of my needs._
+These are my goto plugins and cover almost of my needs.
