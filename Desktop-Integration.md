@@ -2,7 +2,7 @@
 
 ![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/VST-As-Standalone-dock.png)
 
-The first step towrads having Desktop Integration, meaning being able to launch applications with Wine-NSPA's feature
+The first step towrads having Desktop Integration, meaning; being able to launch applications with Wine-NSPA's feature
 sets enabled is to setup Wine-NSPA's Environment Variables globally. IF you haven't already; read the page below for 
 information on how to set up Environment Variables globally.
 
