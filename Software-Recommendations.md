@@ -56,6 +56,3 @@ _I'm not going to give a list of recommendations for VST plugins; there are simp
 
 But if you are curious; I mostly use Native Instruments Komplete 13, (AAS) Applied Acoustics Systems and U-he plugins. 
 These are my goto plugins and cover almost of my needs._
-
-Finally, just to reiterate an important detial; I recommend avoiding standalone Windows applications. You are much 
-better off using Winelib-based apps, full stop.
