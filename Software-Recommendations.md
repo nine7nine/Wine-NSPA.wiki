@@ -17,11 +17,11 @@ https://github.com/wineasio/wineasio
 Personally, I tend to avoid standalone applications (.exe) in Wine-NSPA. However, sometimes, I may still need to 
 launch one and having the WineASIO driver installed and available is still a good thing. 
 
-_Why don't I use or recommend using Standalone Windows apps? 
+Why don't I use or recommend using Standalone Windows apps? 
 
 Recent versions of Wine are a bit finicky with them. There can be some issues with locking/blocking and also due to gcc's 
 stack smashing detector; I've bumped into issues running multiple standalone proaudio applications, with WineASIO. -- On 
-top of this, you really want to be running Winelib applications, because threading is handled differently (--> read properly!)._
+top of this, you really want to be running Winelib applications, because threading is handled differently (--> read properly!).
 
 ### Yabridge: 
 
