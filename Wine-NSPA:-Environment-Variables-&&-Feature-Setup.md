@@ -50,6 +50,9 @@ WINEDEBUG=-all
 ```
 this ensures that Wine-NSPA will run exactly how I want, regardless of how the app is started.
 
+In my case, jackd is running with an RT priority of 90, and the highest wine-related jackd thread will be
+86. Followed by the highest wine thread priorities being 80 (wineserver), and so on.
+
 NOTE: In some cases, you may choose/need to Override an env variable. This can be done at the commandline, 
 via scripts or by customizing .desktop files / launchers. Your override will take precedence over the 
 gloaballly set env variable.
