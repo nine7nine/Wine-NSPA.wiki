@@ -26,7 +26,7 @@ WINEPREFIX=/home/ninez/Winebox/winebox-master
 # Set wine path
 WINEPATH="/usr/lib"
 # RT policy should be FF
-WINE_RT_PRIO=78
+WINE_RT_PRIO=80
 WINE_RT_POLICY="FF"
 # RT policy should be RR and low RT prio
 NTDLL_RT_PRIO=5
@@ -40,9 +40,9 @@ WINE_LOGICAL_CPUS_AS_CORES=1
 # Large Address Awareness
 WINE_LARGE_ADDRESS_AWARE=1
 # From Staging
-STAGING_WRITECOPY=0
+STAGING_WRITECOPY=1
 # don't use with staging writecopy
-WINE_DISABLE_KERNEL_WRITEWATCH=0
+WINE_DISABLE_KERNEL_WRITEWATCH=1
 # Preloader Remap Stack 
 WINEPRELOADREMAPSTACK='on-conflict'
 # disable debugging/spam
