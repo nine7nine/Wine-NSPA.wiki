@@ -39,7 +39,7 @@ WINEFSYNC_SPINCOUNT=128
 WINE_LOGICAL_CPUS_AS_CORES=1
 # Large Address Awareness
 WINE_LARGE_ADDRESS_AWARE=1
-# From Staging
+# From Staging (buggy, keep disabled)
 STAGING_WRITECOPY=0
 # don't use with staging writecopy
 WINE_DISABLE_KERNEL_WRITEWATCH=1
