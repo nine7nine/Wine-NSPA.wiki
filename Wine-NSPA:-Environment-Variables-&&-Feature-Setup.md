@@ -40,7 +40,7 @@ WINE_LOGICAL_CPUS_AS_CORES=1
 # Large Address Awareness
 WINE_LARGE_ADDRESS_AWARE=1
 # From Staging
-STAGING_WRITECOPY=1
+STAGING_WRITECOPY=0
 # don't use with staging writecopy
 WINE_DISABLE_KERNEL_WRITEWATCH=1
 # Preloader Remap Stack 
