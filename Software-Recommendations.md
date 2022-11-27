@@ -50,6 +50,12 @@ This gives me a nice Sand-boxed VST host, where I can have flexible routing and 
 sessions and all of that jazz. Sometimes, it's advantageous to host VSTs in a Windows-based host. In particular, 
 performance can be better and it can be helpful in keeping your VSTs isolated from your DAW.
 
+### Non/New Session Manager
+
+https://github.com/jackaudio/new-session-manager
+
+NSM is super handy for managing applications / sessions in JAck (or Pipewire). Personally, I hate the new frontend for NSM, and vastly prefer the old FLTK interface. Luckily, it is still provided ;-) I'd say checkout Agordejo (the new frontend), as that's recommended, but if you prefer some simplicity -> nsm-legacy-gui is still available.
+
 ### VSTs?:
 
 I'm not going to give a list of recommendations for VST plugins; there are simply too many out there to list.
