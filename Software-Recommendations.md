@@ -54,7 +54,7 @@ performance can be better and it can be helpful in keeping your VSTs isolated fr
 
 https://github.com/jackaudio/new-session-manager
 
-NSM is super handy for managing applications / sessions in JAck (or Pipewire). Personally, I hate the new frontend for NSM, and vastly prefer the old FLTK interface. Luckily, it is still provided ;-) I'd say checkout Agordejo (the new frontend), as that's recommended, but if you prefer some simplicity -> nsm-legacy-gui is still available.
+NSM is super handy for managing applications / sessions in Jack (or Pipewire). Personally, I hate the new frontend for NSM, and vastly prefer the old FLTK interface. Luckily, it is still provided ;-) I'd say checkout Agordejo (the new frontend), as that's recommended, but if you prefer some simplicity -> nsm-legacy-gui is still available.
 
 ### VSTs?:
 
