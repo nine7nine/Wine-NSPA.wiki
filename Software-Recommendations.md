@@ -60,10 +60,7 @@ The above code helps to solve two serious issues within Wine.
 * #1 application threads need to be prioritized differently to avoid threading problems / locking issues. 
 * #2 Wineserver is single-threaded and a bottleneck... 
 
-The above code largely solves both of these issues. NOTE: Currently highly WIP/Experimental. 
-
-Ableton Live 11 running in Wine-NSPA with the new experimental wineserver + RT code.
-![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/Live11.png)
+The above code largely solves both of these issues.
 
 ### VSTs?:
 
