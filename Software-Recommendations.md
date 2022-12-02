@@ -60,7 +60,7 @@ The above code helps to solve two serious issues within Wine.
 * #1 application threads need to be prioritized differently to avoid threading problems / locking issues. 
 * #2 Wineserver is single-threaded and a bottleneck... 
 
-The above code largely solves both of these issues.
+This is all WIP/experimental. but I should get this code / support ironed out for Wine-NSPA-8.0, if not soooner.
 
 ### VSTs?:
 
