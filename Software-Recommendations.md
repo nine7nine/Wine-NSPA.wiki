@@ -47,15 +47,20 @@ NSM is super handy for managing applications / sessions in Jack (or Pipewire). P
 
 https://github.com/wineasio/wineasio
 
-Personally, I tend to avoid standalone applications (.exe) in Wine-NSPA. However, sometimes, I may still need to 
-launch one and having the WineASIO driver installed and available is still a good thing. 
+WineASIO is an ASIO driver for Wine/Jack. It's a great peice of software, but it's been challenging to support DAWs and standalone
+applications in Wine-NSPA. ~ This is in large part because Wine's threading and RT support is dicey. It's historically been much easier
+to support WineLib apps, as there are in part unix/linux apps... That said: I am currently working on changing this. I have some
+new code that should help more heavy-duty proaudio apps run in Wine-NSPA.
 
-Why don't I use or recommend using Standalone Windows apps? 
+See this commit: https://github.com/nine7nine/Wine-NSPA/commit/6de74322a0e73d3b038c71a61bf85a9dd1a65fae
+and this patch: https://github.com/nine7nine/Wine-NSPA/blob/main/wine-tkg-git/wine-tkg-userpatches/0083-server-request_shmem_per_thread.mypatch
 
-Recent versions of Wine are a bit finicky with them. There can be some issues with locking/blocking and also due to gcc's 
-stack smashing detector; I've bumped into issues running multiple standalone proaudio applications, with WineASIO. -- On 
-top of this, you really want to be running Winelib applications, because threading is handled differently (--> read properly!).
+The above code helps to solve two serious issues within Wine. 
 
+* #1 application threads need to be prioritized differently to avoid threading problems / locking issues. 
+* #2 Wineserver is single-threaded and a bottleneck... 
+
+The above code largely solves both of these issues. While currently highly WIP/Experimental, I am actually able to run Ableton Live 11 reasonably well in Wine-NSPA. NOTE: I do plan to fully support it within months (likely for Wine-NSPA-8.0 builds)
 
 ### VSTs?:
 
