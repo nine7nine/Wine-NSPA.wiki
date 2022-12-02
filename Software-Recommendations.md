@@ -52,8 +52,8 @@ applications in Wine-NSPA. ~ This is in large part because Wine's threading and 
 to support WineLib apps, as there are in part unix/linux apps... That said: I am currently working on changing this. I have some
 new code that should help more heavy-duty proaudio apps run in Wine-NSPA.
 
-See this commit: https://github.com/nine7nine/Wine-NSPA/commit/6de74322a0e73d3b038c71a61bf85a9dd1a65fae
-and this patch: https://github.com/nine7nine/Wine-NSPA/blob/main/wine-tkg-git/wine-tkg-userpatches/0083-server-request_shmem_per_thread.mypatch
+* See commit: https://github.com/nine7nine/Wine-NSPA/commit/6de74322a0e73d3b038c71a61bf85a9dd1a65fae
+* See patch: https://github.com/nine7nine/Wine-NSPA/blob/main/wine-tkg-git/wine-tkg-userpatches/0083-server-request_shmem_per_thread.mypatch
 
 The above code helps to solve two serious issues within Wine. 
 
