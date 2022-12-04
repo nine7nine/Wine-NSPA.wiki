@@ -1,4 +1,4 @@
-#
+```#
 # This file is parsed by pam_env module
 #
 # Syntax: simple "KEY=VAL" pairs on separate lines
