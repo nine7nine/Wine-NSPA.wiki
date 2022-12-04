@@ -1,18 +1,3 @@
-### Setting up your environment for Wine-NSPA:
-
-![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/software-banner.png)
-
-Most of Wine-NSPA's features are enabled or setup via Environment Variables, so in order to make use of them; you
-are required to have them set up, before running Wine-NSPA / your apps. Generally, the best way to do this is to
-simply setup Wine-NSPA's Environment globally / system-wide. 
-
-Why? because in order to have ease-of-use and desktop integration, you don't want to manually have to set them up
-every time you launch an app. ~ This is especially true when using .desktop files / launchers. The process is very 
-simple. On my system, I set all of my desired Environment Variables in /etc/environment. 
-
-Here is what that looks like; 
-
-```
 #
 # This file is parsed by pam_env module
 #
@@ -47,12 +32,3 @@ WINE_DISABLE_KERNEL_WRITEWATCH=1
 WINEPRELOADREMAPSTACK='on-conflict'
 # disable debugging/spam
 WINEDEBUG=-all
-```
-this ensures that Wine-NSPA will run exactly how I want, regardless of how the app is started.
-
-In my case, jackd is running with an RT priority of 90, and the highest wine-related jackd thread will be
-86. Followed by the highest wine thread priorities being 80 (wineserver), and so on.
-
-NOTE: In some cases, you may choose/need to Override an env variable. This can be done at the commandline, 
-via scripts or by customizing .desktop files / launchers. Your override will take precedence over the 
-gloaballly set env variable.
