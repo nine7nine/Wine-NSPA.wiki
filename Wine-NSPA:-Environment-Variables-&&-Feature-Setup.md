@@ -28,7 +28,7 @@ WINEPATH="/usr/lib"
 # Wine User & Wiseserver Threads
 SRV_RT_POLICY=RR
 WINE_RT_PRIO=80
-WINE_RT_POLICY="FF"
+WINE_RT_POLICY="RR"
 # Wine, Ntdll & kernel Threads
 NTDLL_RT_PRIO=5
 NTDLL_RT_POLICY="RR"
