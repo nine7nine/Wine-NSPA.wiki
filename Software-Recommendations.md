@@ -32,10 +32,10 @@ note: I suggest building from the git branch, as well.
 
 https://kushview.net/ && https://github.com/kushview/Element
 
-Kushview Element is a personal favorite of mine. I run the Windows version of Element in Wine; VST-as-Standalone style. 
-This gives me a nice Sand-boxed VST host, where I can have flexible routing and connectivity, and I can also save/recall 
+Kushview Element is a personal favorite of mine. I run the Windows version of Element in Wine; This gives me 
+a nice Sand-boxed VST host, where I can have flexible routing and connectivity, and I can also save/recall 
 sessions and all of that jazz. Sometimes, it's advantageous to host VSTs in a Windows-based host. In particular, 
-performance can be better and it can be helpful in keeping your VSTs isolated from your DAW.
+performance can be better and it can be helpful in keeping your VSTs isolated from your (linux) DAW.
 
 ### Non/New Session Manager
 
@@ -47,20 +47,11 @@ NSM is super handy for managing applications / sessions in Jack (or Pipewire). P
 
 https://github.com/wineasio/wineasio
 
-WineASIO is an ASIO driver for Wine/Jack. It's a great peice of software, but it's been challenging to support DAWs and standalone
-applications in Wine-NSPA. ~ This is in large part because Wine's threading and RT support is dicey. It's historically been much easier
-to support WineLib apps, as there are in part unix/linux apps... That said: I am currently working on changing this. I have some
-new code that should help more heavy-duty proaudio apps run in Wine-NSPA.
+WineASIO is an ASIO driver for Wine/Jack. It's a great piece of software, allowing ASIO applications to work in Wine. For a long time it as a bit tricky to properly support some standalone apps in Wine-NSPA, due to some threading /blocking issues -- However, I have solved this issue. Additionally, I have been working on improving performance / scalability of Wine-NSPA. See below: 
 
 * See commit: https://github.com/nine7nine/Wine-NSPA/commit/6de74322a0e73d3b038c71a61bf85a9dd1a65fae
 * See patch: https://github.com/nine7nine/Wine-NSPA/blob/main/wine-tkg-git/wine-tkg-userpatches/0083-server-request_shmem_per_thread.mypatch
-
-The above code helps to solve two serious issues within Wine. 
-
-* #1 application threads need to be prioritized differently to avoid threading problems / locking issues. 
-* #2 Wineserver is single-threaded and a bottleneck... 
-
-This is all WIP/experimental. but I should get this code / support ironed out for Wine-NSPA-8.0, if not soooner.
+* See patch: https://github.com/nine7nine/Wine-NSPA/blob/main/wine-tkg-git/wine-tkg-userpatches/0098-Winserver_rt-set_pthread_attr_for_threads_no_bleeding.mypatch
 
 ### VSTs?:
 
