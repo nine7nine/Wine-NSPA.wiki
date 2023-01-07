@@ -51,7 +51,6 @@ WineASIO is an ASIO driver for Wine/Jack. It's a great piece of software, allowi
 
 * See commit: https://github.com/nine7nine/Wine-NSPA/commit/6de74322a0e73d3b038c71a61bf85a9dd1a65fae
 * See patch: https://github.com/nine7nine/Wine-NSPA/blob/main/wine-tkg-git/wine-tkg-userpatches/0083-server-request_shmem_per_thread.mypatch
-* See patch: https://github.com/nine7nine/Wine-NSPA/blob/main/wine-tkg-git/wine-tkg-userpatches/0098-Winserver_rt-set_pthread_attr_for_threads_no_bleeding.mypatch
 
 ### VSTs?:
 
