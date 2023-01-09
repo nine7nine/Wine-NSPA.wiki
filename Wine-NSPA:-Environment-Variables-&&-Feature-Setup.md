@@ -1,4 +1,4 @@
-### Setting up your environment for Wine-NSPA:
+https://github.com/nine7nine/Wine-NSPA/wiki/Wine-NSPA%3A-Environment-Variables-%26%26-Feature-Setup/_edit### Setting up your environment for Wine-NSPA:
 
 ![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/software-banner.png)
 
@@ -85,4 +85,4 @@ DefaultLimitRTPRIO=98
 ```
 Note: You likely will also need to have properly setup your user's ability to have realtime process management. This varies slightly between distributions, but here is Archlinux' wiki on the topic: https://wiki.archlinux.org/title/realtime_process_management.
 
-TODO: Add Section on working with CGroups support
+### TODO: Add Section on working with CGroups support
