@@ -1,4 +1,4 @@
-### Sehttps://github.com/nine7nine/Wine-NSPA/wiki/Wine-NSPA%3A-Environment-Variables-%26%26-Feature-Setup/_edittting up your environment for Wine-NSPA:
+### Setting up your environment for Wine-NSPA:
 
 ![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/software-banner.png)
 
@@ -60,4 +60,17 @@ In my case, jackd is running with an RT priority of 90, and the highest wine-rel
 
 NOTE: In some cases, you may choose/need to Override an env variable. This can be done at the commandline, 
 via scripts or by customizing .desktop files / launchers. Your override will take precedence over the 
-gloaballly set env variable.
+globally set env variable.
+
+### Systemd
+
+Due to most distributions default systemd configurations, you will likely need to modify your settings. Wine-NSPA may not start up correctly without doing so (for example mmap failing or hitting open file / fd limits). This applies to both /etc/systemd/user.conf and /etc/systemd/system.conf
+
+```
+DefaultLimitNOFILE=1024:16777216
+DefaultLimitNPROC=500000
+DefaultLimitMEMLOCK=infinity
+DefaultLimitSIGPENDING=infinity
+DefaultLimitRTPRIO=98
+```
+Note: You likely will also need to have properly setup your user's ability to have realtime process management. This varies slightly between distributions, but here is Archlinux' wiki on the topic: https://wiki.archlinux.org/title/realtime_process_management
