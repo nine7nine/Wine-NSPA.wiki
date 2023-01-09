@@ -2,6 +2,8 @@
 
 ![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/software-banner.png)
 
+### /etc/Environment (aka: enabling Wine-NSPA's features)
+
 Most of Wine-NSPA's features are enabled or setup via Environment Variables, so in order to make use of them; you
 are required to have them set up, before running Wine-NSPA / your apps. Generally, the best way to do this is to
 simply setup Wine-NSPA's Environment globally / system-wide. 
