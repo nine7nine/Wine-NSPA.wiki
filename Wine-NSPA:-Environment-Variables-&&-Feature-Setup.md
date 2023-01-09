@@ -60,15 +60,19 @@ In my case, jackd is running with an RT priority of 90, and the highest wine-rel
 
 NOTE: In some cases, you may choose/need to Override an env variable. This can be done at the commandline, 
 via scripts or by customizing .desktop files / launchers. Your override will take precedence over the 
-globally set env variable... For example, sometimes you may want/need to run an application's installer with 
-SCHED_OTHER, rather than the default SCHED_RR setup above (of the installer may fail to work correctly)... This
-is simple to do, simply do the following:
+globally set env variable... For example, sometimes you may need to run an application's installer with 
+SCHED_OTHER policy, rather than the default SCHED_RR that was setup above (or the installer may fail to work correctly). 
+This is very simple to do, simply do the following:
 
 ```
-WINE_RT_POLICY=TS wine /path/to/your/installer
+$ WINE_RT_POLICY=TS wine /path/to/your/installer
 ```
+( TS (Time Sharing) = SCHED_OTHER )
 
-### Systemd
+note: by default, you want to be using either SCHED_RR or possibly SCHED_FF... but having TS as an available override is 
+important, in cases like the above, as a workaround.
+
+### Systemd vs. Process Management
 
 Due to most distributions default systemd configurations, you will likely need to modify your settings. Wine-NSPA may not start up correctly without doing so (for example mmap failing or hitting open file / fd limits). This applies to both /etc/systemd/user.conf and /etc/systemd/system.conf
 
@@ -79,4 +83,6 @@ DefaultLimitMEMLOCK=infinity
 DefaultLimitSIGPENDING=infinity
 DefaultLimitRTPRIO=98
 ```
-Note: You likely will also need to have properly setup your user's ability to have realtime process management. This varies slightly between distributions, but here is Archlinux' wiki on the topic: https://wiki.archlinux.org/title/realtime_process_management
+Note: You likely will also need to have properly setup your user's ability to have realtime process management. This varies slightly between distributions, but here is Archlinux' wiki on the topic: https://wiki.archlinux.org/title/realtime_process_management.
+
+TODO: Add Section on working with CGroups support
