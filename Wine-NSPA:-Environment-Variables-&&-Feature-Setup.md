@@ -60,7 +60,13 @@ In my case, jackd is running with an RT priority of 90, and the highest wine-rel
 
 NOTE: In some cases, you may choose/need to Override an env variable. This can be done at the commandline, 
 via scripts or by customizing .desktop files / launchers. Your override will take precedence over the 
-globally set env variable.
+globally set env variable... For example, sometimes you may want/need to run an application's installer with 
+SCHED_OTHER, rather than the default SCHED_RR setup above (of the installer may fail to work correctly)... This
+is simple to do, simply do the following:
+
+```
+WINE_RT_POLICY=TS wine /path/to/your/installer
+```
 
 ### Systemd
 
