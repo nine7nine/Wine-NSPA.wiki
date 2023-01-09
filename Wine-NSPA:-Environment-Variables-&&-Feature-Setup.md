@@ -1,4 +1,4 @@
-https://github.com/nine7nine/Wine-NSPA/wiki/Wine-NSPA%3A-Environment-Variables-%26%26-Feature-Setup/_edit### Setting up your environment for Wine-NSPA:
+### Setting up your environment for Wine-NSPA:
 
 ![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/software-banner.png)
 
