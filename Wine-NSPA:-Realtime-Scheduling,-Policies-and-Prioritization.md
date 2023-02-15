@@ -32,14 +32,14 @@ glitching? Well, it's likely because the plugin's worker threads weren't running
 RT Scheduling in Wine-NSPA is controlled via Environment Variables. These are;
 
 * __WINE_RT_PRIO=78__ : Set RT thread Prioties from Wineserver -> Sets highest priority, then decrements by 2.
-* __WINE_RT_POLICY="FF"__ : Set RT Policy from Wineserver. -> FF(SCHED_FIFO) and RR(SCHED_RR) policies.
+* __WINE_RT_POLICY="RR"__ : Set RT Policy from Wineserver. -> FF(SCHED_FIFO) and RR(SCHED_RR) policies.
 * __NTDLL_RT_PRIO=5__ : Set RT thread priorities from Ntdll -> NT threads: fsync'd APCs or non-winAPI pthreads. 
 * __NTDLL_RT_POLICY="RR"__ : Set NTDLL scheduling policy. -> supports FF(SCHED_FIFO), RR(SCHED_RR) and TS(SCHED_OTHER).
 
 note: Setting NTDLL_RT_POLICY=TS will make all non-WinAPI threads SCHED_OTHER, but will not affect APCs / Fsync threads.
       This basically sets up Wine-NSPA's RT threads to behave like the Wine-RT patch in Wine-Staging.
 
-Wineserver SHMEM Per Thread:
+### Wineserver SHMEM Per Thread:
 
 It's important to note that Wineserver ends up being heavily multi-threaded, due to the SHMEM Per Thread patch. This patch creates shared memory per thread for server requests and replies ~ this is actually super helpful for proaudio / RT apps, because it means that wineserver (single-threaded usually) doesn't get hammered by realtime requests, as much. Instead these are deferred to the SHMEM threads... 
 
