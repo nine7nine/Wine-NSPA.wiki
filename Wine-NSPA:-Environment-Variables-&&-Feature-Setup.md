@@ -50,10 +50,6 @@ WINE_DISABLE_KERNEL_WRITEWATCH=1
 WINEPRELOADREMAPSTACK='on-conflict'
 # disable debugging/spam
 WINEDEBUG=-all
-# mmdevdrv/winepulse Audio Hacks
-DEF_AUDIO_PERIOD=50000 
-MIN_AUDIO_PERIOD=30000 
-AUDIO_EXTRA_SAFE_RT=20000
 ```
 this ensures that Wine-NSPA will run exactly how I want, regardless of how the app is started.
 
