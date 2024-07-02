@@ -24,7 +24,7 @@ Here is what that looks like;
 # Wine-NSPA
 #
 # Set the Wine-Prefix
-WINEPREFIX=/home/ninez/Winebox/winebox-master
+# WINEPREFIX=/home/ninez/Winebox/winebox-master
 # Set wine path
 WINEPATH="/usr/lib"
 # Wine User & Wiseserver Threads
