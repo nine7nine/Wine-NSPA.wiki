@@ -32,9 +32,7 @@ $ make
 $ sudo make install
 ```
 
-You need both 32bit/64bit versions to build with 32/64bit Wine-NSPA. The above is using the libs paths on Arch, other distros may use other paths, such ad lib64, lib32 or whatever. But as I use Arch - that's what i focus on.
-
-After you have librtpi on your system, the next step is to move the the librpti patchwork into the build system:
+You need both 32bit/64bit versions to build with 32/64bit Wine-NSPA. The above is using the libs paths on Arch, other distros may use other paths, such ad lib64, lib32 or whatever. But as I use Arch - that's what i focus on. After you have librtpi installed on your system, the next step is to move the the librpti patchwork into the build system:
 
 1. Copy the patches contained in `librpti-stuff` into the `wine-tkg-userpatches` directory.
 2. Build Wine-NSPA normally (as outlined above via `makepkg -si`).
