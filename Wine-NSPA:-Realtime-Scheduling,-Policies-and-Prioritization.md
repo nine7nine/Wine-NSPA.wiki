@@ -44,5 +44,5 @@ In practice, this means that some plugins/apps that may use a large threadpool a
 
 note: this may add some overhead.
 
-TODO: Add Large/Huge Pages setup information - Must be done on the host-Linux system, not in Wine-NSPA.
+## TODO: Add Large/Huge Pages setup information - Must be done on the host-Linux system, not in Wine-NSPA.
  
