@@ -57,7 +57,7 @@ ____________________
 
 ### SPECIAL NOTE: 
 
-It is recommended to use my kernel (or another RT kernel, if using PI Mutexes). I do not use/test other kernels, especially not poorly configured distro kernels that aren't setup to be deterministic or offer low-latency... and before anyone flames about this:
+It is recommended to use my kernel (or another RT kernel, especially if using PI Mutexes). I do not use/test other kernels, especially not poorly configured distro kernels that aren't setup to be deterministic or offer low-latency... and before anyone flames about this:
 
 ### Stock Arch kernel (Cyclictest):
 
