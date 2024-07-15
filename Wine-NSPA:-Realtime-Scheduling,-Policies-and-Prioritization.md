@@ -17,21 +17,18 @@ Have a look below;
 
 Here, we can see wine's own process threads are running as Real-Time. What you can't see here is that these threads
 are mostly futex-related and are running with SCHED_RR policy, while the highest RT priority threads are FIFO. -- Some 
-threads are hardcoded to be SCHED_FIFO, as they do not want SCHED_RR behaviour. -- These include Wineserver, kernel-mode APCs 
-and all THREAD_PRIORITY_TIME_CRITICAL threads. However, the main process threads do not run as Real-Time... 
+threads are hardcoded to be SCHED_FIFO, as they do not want SCHED_RR behaviour. -- These include Wineserver, kernel-mode APCs and all THREAD_PRIORITY_TIME_CRITICAL threads. However, the main process threads do not run as Real-Time... 
 
 Next, let's have a look at application threads; 
 
 ![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/wine-nspa_app_threads.png)
 
-The very highest priority RT threads are FIFO (winAPI THREAD_PRIORITY_TIME_CRITICAL = -76); while all lower RT priority threads 
-are SCHED_RR. Notably, the very lowest RT priority threads are important; _these are worker threads and the Wine-rt patch 
-can't set them as RT properly._ <- Have you ever ran into a multi-processor mode in a plugin that causes xruns and 
+The very highest priority RT threads are FIFO (winAPI THREAD_PRIORITY_TIME_CRITICAL = -78); while all lower RT priority threads are SCHED_RR. Notably, the very lowest RT priority threads are important; _these are worker threads and the Wine-rt patch can't set them as RT properly._ <- Have you ever ran into a multi-processor mode in a plugin that causes xruns and 
 glitching? Well, it's likely because the plugin's worker threads weren't running with Real-Time priorities...
 
 RT Scheduling in Wine-NSPA is controlled via Environment Variables. These are;
 
-* __WINE_RT_PRIO=78__ : Set RT thread Prioties from Wineserver -> Sets highest priority, then decrements by 2.
+* __WINE_RT_PRIO=80__ : Set RT thread Prioties from Wineserver -> Sets highest priority, then decrements by 2.
 * __WINE_RT_POLICY="RR"__ : Set RT Policy from Wineserver. -> FF(SCHED_FIFO) and RR(SCHED_RR) policies.
 * __NTDLL_RT_PRIO=5__ : Set RT thread priorities from Ntdll -> NT threads: fsync'd APCs or non-winAPI pthreads. 
 * __NTDLL_RT_POLICY="RR"__ : Set NTDLL scheduling policy. -> supports FF(SCHED_FIFO), RR(SCHED_RR) and TS(SCHED_OTHER).
@@ -47,4 +44,5 @@ In practice, this means that some plugins/apps that may use a large threadpool a
 
 note: this may add some overhead.
 
+TODO: Add Large/Huge Pages setup information - Must be done on the host-Linux system, not in Wine-NSPA.
  
