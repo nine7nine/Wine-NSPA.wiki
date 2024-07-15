@@ -3,7 +3,7 @@
 
 --> [Wine-NSPA: Wiki Home](https://github.com/nine7nine/Wine-NSPA/wiki)
 
---> [Installation](https://github.com/nine7nine/Wine-NSPA/wiki/Installation)
+--> [Wine-NPSA: Installation](https://github.com/nine7nine/Wine-NSPA/wiki/Installation)
 
 --> [RT-Scheduling, Policies and Prioritization](https://github.com/nine7nine/Wine-NSPA/wiki/Wine-NSPA:-Realtime-Scheduling,-Policies-and-Prioritization)
 
