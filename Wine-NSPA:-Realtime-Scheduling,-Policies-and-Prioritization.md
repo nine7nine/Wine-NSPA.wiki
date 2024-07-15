@@ -40,7 +40,4 @@ note: Setting NTDLL_RT_POLICY=TS will make all non-WinAPI threads SCHED_OTHER, b
 
 It's important to note that Wineserver ends up being heavily multi-threaded, due to the SHMEM Per Thread patch. This patch creates shared memory per thread for server requests and replies ~ this is actually super helpful for proaudio / RT apps, because it means that wineserver (single-threaded usually) doesn't get hammered by realtime requests, as much. Instead these are deferred to the SHMEM threads... 
 
-In practice, this means that some plugins/apps that may use a large threadpool and/or support Multi-threaded Mode will likely run better. U-he plugins such as Ace & Diva are two examples. But even NI Kontakt will scale better using this code/patchwork.
-
-___TODO: Add Large/Huge Pages setup information - Must be done on the host-Linux system, not in Wine-NSPA!___
- 
+In practice, this means that some plugins/apps that may use a large threadpool and/or support Multi-threaded Mode will likely run better. U-he plugins such as Ace & Diva are two examples. But even NI Kontakt will scale better using this code/patchwork. 
