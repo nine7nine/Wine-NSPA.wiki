@@ -15,7 +15,8 @@ and when updating/rebuilding: `makepkg -fsi`
 At this time librtpi will likely need to be built manually. This is easy:
 
 1. Get the code: https://github.com/nine7nine/librtpi
-2. Build and install it:
+2. `cd` into the `librtpi` directory
+3. Build and install it:
 
 #### 64-bit Libs
 ```
@@ -26,7 +27,7 @@ $ sudo make install
 
 #### 32bit support:
 ```
-$ make clean
+$ make clean (after making the 64bit build)
 $ ./configure CC="gcc -m32" CXX="g++ -m32" PKG_CONFIG="i686-pc-linux-gnu-pkg-config" --host=i686-pc-linux-gnu --libdir=/usr/lib32 --prefix=/usr/lib32
 $ make
 $ sudo make install
@@ -71,7 +72,7 @@ T: 6 ( 7216) P:90 I:200 C:  38525 Min:      1 Act:    1 Avg:    1 Max:      43
 T: 7 ( 7217) P:90 I:200 C:  38513 Min:      1 Act:    1 Avg:    2 Max:      44
 ```
 
-While not an extensive stresstest - you get the idea, stock kernels are non-determistic. 
+While not an extensive stresstest - you get the idea, stock kernels are non-deterministic. 
 
 The differences are staggering.
 
