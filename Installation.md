@@ -8,7 +8,9 @@ On ArchLinux (or Arch-based Distros):
 2. `cd` into the `wine-nspa-8x-git` directory
 3. execute `makepkg -si`
 
-and when updating/rebuilding: `makepkg -fsi`
+...and when rebuilding: `makepkg -fsi`.
+
+NOTE: I don't provide build instructions for other distributions, as I only use Archlinux and lack the time && resources to test other popular distros... It should be possible, and I would be happy to add instructions: should someone else provide them / test it out! (eg: there is a script for building non-makepkg builds).
 
 ## Installation with PI Mutex Support 
 
@@ -25,15 +27,22 @@ $ make
 $ sudo make install
 ```
 
+After building the 64bit libs and Before building the 32bit libs, execute:
+
+```
+$ make clean
+```
+
 #### 32bit support:
 ```
-$ make clean (after making the 64bit build)
 $ ./configure CC="gcc -m32" CXX="g++ -m32" PKG_CONFIG="i686-pc-linux-gnu-pkg-config" --host=i686-pc-linux-gnu --libdir=/usr/lib32 --prefix=/usr/lib32
 $ make
 $ sudo make install
 ```
 
-You need both 32bit/64bit versions to build with 32/64bit Wine-NSPA. The above is using the libs paths on Arch, other distros may use other paths, such ad lib64, lib32 or whatever. But as I use Arch - that's what i focus on. After you have librtpi installed on your system, the next step is to move the the librpti patchwork into the build system:
+You need both 32bit/64bit versions to build with 32/64bit Wine-NSPA. The above is using the libs paths on Arch, other distros may use other paths, such ad lib64, lib32 or whatever. But as I use Arch - that's what i focus on. 
+
+After you have librtpi installed on your system, the next step is to move the the librpti patchwork into the build system:
 
 1. Copy the patches contained in `librpti-stuff` into the `wine-tkg-userpatches` directory.
 2. Build Wine-NSPA normally (as outlined above via `makepkg -si`).
