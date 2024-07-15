@@ -12,7 +12,7 @@ On ArchLinux (or Arch-based Distros):
 
 ...and when rebuilding: `makepkg -fsi`.
 
-__NOTE: I don't provide build instructions for other distributions, as I only use Archlinux and lack the time && resources to test other popular distros... It should be possible, and I would be happy to add instructions: should someone else provide them / test it out! (eg: there is a script for building non-makepkg builds).__
+___NOTE: I don't provide build instructions for other distributions, as I only use Archlinux and lack the time && resources to test other popular distros... It should be possible, and I would be happy to add instructions: should someone else provide them / test it out! (eg: there is a script for building non-makepkg builds).___
 ____________________
 
 ## Installation with PI Mutex Support 
@@ -30,7 +30,7 @@ $ make
 $ sudo make install
 ```
 
-After building the 64bit libs and Before building the 32bit libs, execute:
+After building/installing the 64bit libs, but Before building the 32bit libs, execute:
 
 ```
 $ make clean
@@ -43,7 +43,7 @@ $ make
 $ sudo make install
 ```
 
-You need both 32bit/64bit versions to build with 32/64bit Wine-NSPA. The above is using the libs paths on Arch, other distros may use other paths, such ad lib64, lib32 or whatever. But as I use Arch - that's what i focus on. 
+You need both 32bit/64bit versions to build with 32/64bit Wine-NSPA. The above is using the libs paths on Arch, other distros may use other paths, such as `/usr/lib64`, `/usr/lib32` or whatever. But as I use Arch - that's what i focus on. 
 
 
 
