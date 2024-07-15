@@ -50,7 +50,7 @@ You need both 32bit/64bit versions to build with 32/64bit Wine-NSPA. The above i
 Once you have successfully installed librtpi on your system, the next step you will need to do is move the the librpti Wine-NSPA patchwork into the Wine-TKG build system:
 
 1. Copy the patches contained in `librpti-stuff` into the `wine-tkg-userpatches` directory.
-2. `cd` into the wine-nspa-8x-git directory
+2. `cd` back into the `wine-nspa-8x-git` directory
 3. Build Wine-NSPA normally (as outlined above via `makepkg -si`).
 
 ____________________
