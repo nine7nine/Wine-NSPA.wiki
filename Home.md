@@ -9,7 +9,7 @@ _________________________
 
 Installation instructions are available below.
 
-* https://github.com/nine7nine/Wine-NSPA/wiki/Installation: Wine-NSPA: Installation
+* https://github.com/nine7nine/Wine-NSPA/wiki/Installation:-Wine-NSPA:-Installation
 
 _________________________
 ### Realtime-Scheduling, Policies and Prioritization:
