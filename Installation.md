@@ -2,6 +2,8 @@
 
 ![](https://github.com/nine7nine/Wine-NSPA/blob/main/examples/images/terminal-banner.png)
 
+_____________________
+
 On ArchLinux (or Arch-based Distros):
 
 1. clone this repo via `git clone https://github.com/nine7nine/Wine-NSPA.git`
@@ -10,7 +12,8 @@ On ArchLinux (or Arch-based Distros):
 
 ...and when rebuilding: `makepkg -fsi`.
 
-NOTE: I don't provide build instructions for other distributions, as I only use Archlinux and lack the time && resources to test other popular distros... It should be possible, and I would be happy to add instructions: should someone else provide them / test it out! (eg: there is a script for building non-makepkg builds).
+__NOTE: I don't provide build instructions for other distributions, as I only use Archlinux and lack the time && resources to test other popular distros... It should be possible, and I would be happy to add instructions: should someone else provide them / test it out! (eg: there is a script for building non-makepkg builds).__
+____________________
 
 ## Installation with PI Mutex Support 
 
@@ -42,12 +45,19 @@ $ sudo make install
 
 You need both 32bit/64bit versions to build with 32/64bit Wine-NSPA. The above is using the libs paths on Arch, other distros may use other paths, such ad lib64, lib32 or whatever. But as I use Arch - that's what i focus on. 
 
-After you have librtpi installed on your system, the next step is to move the the librpti patchwork into the build system:
+
+
+Once you have successfully installed librtpi on your system, the next step you will need to do is move the the librpti Wine-NSPA patchwork into the Wine-TKG build system:
 
 1. Copy the patches contained in `librpti-stuff` into the `wine-tkg-userpatches` directory.
-2. Build Wine-NSPA normally (as outlined above via `makepkg -si`).
+2. `cd` into the wine-nspa-8x-git directory
+3. Build Wine-NSPA normally (as outlined above via `makepkg -si`).
 
-***NOTE: It is recommended to use my kernel (or another RT kernel, if using PI Mutexes). I do not use/test other kernels, especially not poorly configured distro kernels that aren't setup to be deterministic or offer low-latency... and before anyone flames about this:***
+____________________
+
+### SPECIAL NOTE: 
+
+It is recommended to use my kernel (or another RT kernel, if using PI Mutexes). I do not use/test other kernels, especially not poorly configured distro kernels that aren't setup to be deterministic or offer low-latency... and before anyone flames about this:
 
 ### Stock Arch kernel (Cyclictest):
 
