@@ -83,4 +83,4 @@ DefaultLimitRTPRIO=98
 ```
 Note: You likely will also need to have properly setup your user's ability to have realtime process management. This varies slightly between distributions, but here is Archlinux' wiki on the topic: https://wiki.archlinux.org/title/realtime_process_management.
 
-### TODO: Add Section on working with CGroups support
+### TODO: Add Large/Huge Pages setup information - Must be done on the host-Linux system, not in Wine-NSPA!
