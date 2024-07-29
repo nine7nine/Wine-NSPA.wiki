@@ -31,9 +31,10 @@ WINEPATH="/usr/lib"
 SRV_RT_POLICY=RR
 WINE_RT_PRIO=80
 WINE_RT_POLICY="RR"
-# Wine, Ntdll & kernel Threads
+# Special case: Make almost al threads SCHED_RR
+# Recommendation use "TS" (SCHED_OTHER)
+NTDLL_RT_POLICY="TS"
 NTDLL_RT_PRIO=5
-NTDLL_RT_POLICY="RR"
 # Esync/Fsync
 WINEESYNC=1
 WINEFSYNC=1
