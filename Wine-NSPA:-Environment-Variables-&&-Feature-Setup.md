@@ -32,8 +32,8 @@ SRV_RT_POLICY=RR
 WINE_RT_PRIO=80
 WINE_RT_POLICY="RR"
 # Special case: NTDLL_RT_POLICT: Makes almost al threads SCHED_RR
-# Recommendation use "TS" (SCHED_OTHER), as RT may cause problems.
-NTDLL_RT_POLICY="TS"
+# You may want to use "TS", which is SCHED_OTHER. 
+NTDLL_RT_POLICY="RR"
 NTDLL_RT_PRIO=5
 # Esync/Fsync
 WINEESYNC=1
